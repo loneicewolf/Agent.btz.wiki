@@ -3,27 +3,6 @@ Information About Agent.btz
 
 
 
-
-For more Support
-
-Community
-
-Find the latest advice in our Community.
-
-User Guide
-
-See the user guide for your product on the Help Center.
-
-Contact Support
-
-Chat with or call an expert for help.
-
-Submit a sample
-
-Submit a file or URL for further analysis.
-Technical Details
-Creates these files:
-
 The files "winview.ocx" and "mswmpdat.tlb" holds the log of the files and their location that the malware has installed. The content of these file are encrypted. The file "muxbde40.dll" is the malware itself with a different name.
 Spreading function
 
